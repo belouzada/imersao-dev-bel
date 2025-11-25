@@ -1,0 +1,68 @@
+[
+{
+    "titulo":"Moqueca Capixaba",
+    "subtitulo": "Leve e saborosa",
+    "descricao": "A moqueca capixaba é mais leve que a baiana, pois não leva azeite de dendê.",
+    "link": "https://www.panelinha.com.br/receita/Moqueca-capixaba"
+},
+{
+    "titulo":"Bolo de Fubá",
+    "subtitulo": "Quentinho e macio",
+    "descricao": "Um clássico brasileiro com gostinho de casa de vó, perfeito para acompanhar um café fresquinho.",
+    "link": "https://www.tudogostoso.com.br/receita/433-bolo-de-fuba-com-goiabada.html"
+},
+{
+    "titulo": "Brigadeiro",
+    "subtitulo": "Doce e cremoso",
+    "descricao": "Receita tradicional de brigadeiro de panela",
+    "link": "https://www.tudogostoso.com.br/receita/12-brigadeiro.html"
+},
+{
+    "titulo": "Pão de Queijo",
+    "subtitulo": "Salgado e fofinho",
+    "descricao": "O melhor pão de queijo mineiro",
+    "link": "https://www.tudogostoso.com.br/receita/1292-pao-de-queijo-mineiro.html"
+},
+{
+    "titulo": "Feijoada Completa",
+    "subtitulo": "Prato principal brasileiro",
+    "descricao": "Como preparar uma feijoada completa para a família",
+    "link": "https://www.tudogostoso.com.br/receita/17829-feijoada-completa.html"
+},
+{
+    "titulo": "Coxinha",
+    "subtitulo": "Salgado popular brasileiro",
+    "descricao": "Receita de coxinha de frango com massa de batata.",
+    "link": "https://www.tudogostoso.com.br/receita/139103-coxinha-com-massa-de-batata.html"
+},
+{
+    "titulo": "Vatapá",
+    "subtitulo": "Creme de origem afro-brasileira",
+    "descricao": "Receita de vatapá com pão, camarão seco, leite de coco e azeite de dendê.",
+    "link": "https://www.tudogostoso.com.br/receita/2996-vata-de-camarao-rapido.html"
+},
+{
+    "titulo": "Acarajé",
+    "subtitulo": "Bolinho de feijão-fradinho",
+    "descricao": "Especialidade da culinária baiana, frito no azeite de dendê.",
+    "link": "https://guiadacozinha.com.br/acaraje-legitimo-receita-baiana/"
+},
+{
+    "titulo": "Canjica",
+    "subtitulo": "Doce de milho branco cremoso",
+    "descricao": "Um clássico das festas juninas, servido quente com canela e coco.",
+    "link": "https://www.tudogostoso.com.br/receita/153455-canjica-com-leite-condensado.html"
+},
+{
+    "titulo": "Pamonha",
+    "subtitulo": "Massa de milho verde cozida na palha",
+    "descricao": "Tradicionalmente encontrada nas versões doce, com queijo, ou salgada.",
+    "link": "https://www.receitasnestle.com.br/receitas/pamonha-doce"
+},
+{
+    "titulo": "Pé de Moleque",
+    "subtitulo": "Doce crocante de amendoim",
+    "descricao": "Feito com amendoim torrado e uma calda de açúcar ou rapadura.",
+    "link": "https://www.tudogostoso.com.br/receita/23-pe-de-moleque.html"
+}
+]
